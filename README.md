@@ -14,6 +14,7 @@ Jogo de ação para PC, feito para jogar no navegador com teclado e mouse.
 | Botão do mouse ou J | Atacar |
 | 1 a 9 e 0 | Soltar magias |
 | Espaço | Escapar |
+| K ou botão direito | Giro e escudo da Cavaleira |
 | R | Recarregar o revólver |
 | I | Mochila |
 | Q | Beber poção |
