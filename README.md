@@ -1,29 +1,22 @@
-# O Mago da Floresta Escura
+# Raízes do Vale
 
-Jogo de ação para PC, feito para jogar no navegador com teclado e mouse.
+Jogo de fazenda para celular e PC, feito para jogar no navegador.
 
-- **História:** cinco capítulos, da vila até a torre do rei.
-- **Sobrevivência:** 15 ondas de inimigos e três chefes.
-- **Extras:** slime ajudante, masmorra, baús, santuários, inimigos de elite, combo e conquistas.
-- **Quatro heróis:** Mago, Cavaleira Exilada, Pistoleiro e Coveiro.
+- **História:** 100 de fama em 12 dias para salvar o sítio do vovô.
+- **Tranquilo:** a mesma fazenda, sem prazo.
+- **Tem:** plantar, vender, pedidos da vila, pesca, construções, baús escondidos, santuários, conquistas e uma bolinha verde que ajuda a regar.
 
-## Controles
+## Controles no PC
 
 | Tecla | O que faz |
 |---|---|
 | WASD ou setas | Andar |
-| Botão do mouse ou J | Atacar |
-| 1 a 9 e 0 | Soltar magias |
-| Espaço | Escapar |
-| K ou botão direito | Golpe especial do herói |
-| R | Recarregar o revólver |
-| I | Mochila |
-| Q | Beber poção |
-| E | Loja, santuários e Cripta |
-| P | Pausa |
-| M | Som |
-| F | Tela cheia |
+| Espaço ou E | Fazer tudo: plantar, regar, colher, falar, pescar |
+| 1 a 7 | Escolher a semente |
+| B | Construir |
+| I | Bolsa |
+| Esc | Pausar |
 
-## Créditos
+No celular, use o direcional e o botão AÇÃO.
 
-Assets: Noru · Carlos Wendell. A arte faz parte do jogo e não pode ser revendida nem redistribuída como pacote.
+Assets: Noru · Carlos Wendell
