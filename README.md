@@ -4,6 +4,7 @@ Jogo de ação para PC, feito para jogar no navegador com teclado e mouse.
 
 - **História:** cinco capítulos, da vila até a torre do rei.
 - **Sobrevivência:** 15 ondas de inimigos e três chefes.
+- **Extras:** slime ajudante, masmorra, baús, santuários, inimigos de elite, combo e conquistas.
 - **Quatro heróis:** Mago, Cavaleira Exilada, Pistoleiro e Coveiro.
 
 ## Controles
@@ -14,11 +15,11 @@ Jogo de ação para PC, feito para jogar no navegador com teclado e mouse.
 | Botão do mouse ou J | Atacar |
 | 1 a 9 e 0 | Soltar magias |
 | Espaço | Escapar |
-| K ou botão direito | Giro e escudo da Cavaleira |
+| K ou botão direito | Golpe especial do herói |
 | R | Recarregar o revólver |
 | I | Mochila |
 | Q | Beber poção |
-| E | Loja da Íris |
+| E | Loja, santuários e Cripta |
 | P | Pausa |
 | M | Som |
 | F | Tela cheia |
